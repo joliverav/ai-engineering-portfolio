@@ -1,0 +1,50 @@
+{
+    "baseline": {
+        "train": {
+            "MAE": 16454.185134309755,
+            "RMSLE": 0.6938034164709894,
+            "R2": -0.09498053958342711
+        },
+        "validation": {
+            "MAE": 19697.331996889312,
+            "RMSLE": 0.744140670869942,
+            "R2": -0.18319179446801703
+        },
+        "training_time": 0.09
+    },
+    "random_forest": {
+        "train": {
+            "MAE": 5581.663766008103,
+            "RMSLE": 0.26026569754172096,
+            "R2": 0.8606102264817015
+        },
+        "validation": {
+            "MAE": 7304.13254125983,
+            "RMSLE": 0.2930707781233645,
+            "R2": 0.8193722772269054
+        },
+        "training_time": 6.73
+    },
+    "tuned_random_forest": {
+        "train": {
+            "MAE": 3545.228531762379,
+            "RMSLE": 0.17399353592201544,
+            "R2": 0.939283387403942
+        },
+        "validation": {
+            "MAE": 6243.557933282711,
+            "RMSLE": 0.24850466901210116,
+            "R2": 0.8661143104375277
+        },
+        "training_time": 307.56,
+        "cv_rmsle": 0.35110948973701966,
+        "best_params": {
+            "regressor__n_estimators": 40,
+            "regressor__min_samples_leaf": 4,
+            "regressor__max_samples": 0.5,
+            "regressor__max_features": 0.5,
+            "regressor__max_depth": null
+        }
+    },
+    "selected_model": "tuned_random_forest"
+}

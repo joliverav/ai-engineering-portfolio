@@ -1,0 +1,32 @@
+[project]
+name = "bulldozer-price-prediction"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Jorge Olivera", email = "jorge@streamscan.ai" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "joblib>=1.6.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.6.0",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.10.0",
+    "seaborn>=0.13.2",
+]
+
+[project.scripts]
+bulldozer-price-prediction = "bulldozer_price_prediction:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "jupyterlab>=4.7.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
